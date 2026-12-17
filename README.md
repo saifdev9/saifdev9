@@ -11,7 +11,7 @@
 <picture>
 <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="assets/contributions-phone.svg">
 <source media="(max-width: 1199px)" srcset="assets/contributions-mid.svg">
-<img src="assets/contributions.svg" width="100%" align="top" alt="Contributions in the last year, from 14 Dec 2025 to 16 Dec 2026: 2,664 contributions on 253 of 368 days. Longest streak 13 days, 19 Jul 2026 to 31 Jul 2026. Current streak 1 days. Busiest day 25 Aug 2026 with 218 contributions.">
+<img src="assets/contributions.svg" width="100%" align="top" alt="Contributions in the last year, from 14 Dec 2025 to 17 Dec 2026: 2,664 contributions on 253 of 369 days. Longest streak 13 days, 19 Jul 2026 to 31 Jul 2026. Current streak 1 days. Busiest day 25 Aug 2026 with 218 contributions.">
 </picture>
 </a>
 <a href="https://github.com/saifdev9/gitcloner/actions">
